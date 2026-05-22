@@ -1,0 +1,1 @@
+cl.exe /EHsc /O2 main.cpp /link d3d11.lib dxgi.lib d3dcompiler.lib user32.lib gdi32.lib /SUBSYSTEM:WINDOWS

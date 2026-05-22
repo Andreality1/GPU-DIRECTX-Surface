@@ -1,0 +1,1 @@
+cl /EHsc /O2 main.cpp /Fo:"build\\" /Fe"main.exe" /link d3d11.lib dxgi.lib d3dcompiler.lib user32.lib gdi32.lib /SUBSYSTEM:WINDOWS /IMPLIB:"bin\main.lib" && main.exe
